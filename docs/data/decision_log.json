@@ -3743,6 +3743,79 @@
         "tester": 18845.54,
         "random_seller": 18005.8
       }
+    },
+    {
+      "run_at": "2026-11-28T13:54:44Z",
+      "market_tick": 389,
+      "registered": true,
+      "money": 1985.03,
+      "holdings": {
+        "A": 770.2,
+        "B": 1268.06,
+        "C": 0.0
+      },
+      "decision": {
+        "A": 0.242,
+        "B": -0.775,
+        "C": -0.109
+      },
+      "details": {
+        "A": {
+          "signal": 0.242,
+          "period": 48,
+          "r2": 0.98,
+          "price": 5.3786,
+          "forecast": 5.5116,
+          "horizon": 14,
+          "expected_move_pct": 2.47,
+          "reason": "buy: cycle 48 ticks (R2 0.98) forecasts +2.5% in 14 ticks",
+          "final": 0.242
+        },
+        "B": {
+          "signal": -0.775,
+          "period": 96,
+          "r2": 0.987,
+          "price": 12.7545,
+          "forecast": 11.7531,
+          "horizon": 28,
+          "expected_move_pct": -7.85,
+          "reason": "sell: cycle 96 ticks (R2 0.99) forecasts -7.9% in 28 ticks",
+          "final": -0.775
+        },
+        "C": {
+          "signal": -0.109,
+          "period": 24,
+          "r2": 0.978,
+          "price": 0.8515,
+          "forecast": 0.842,
+          "horizon": 7,
+          "expected_move_pct": -1.12,
+          "reason": "sell: cycle 24 ticks (R2 0.98) forecasts -1.1% in 7 ticks",
+          "final": -0.109
+        }
+      },
+      "leaderboard": {
+        "taharachedi": 22301.16,
+        "gaspard": 21268.26,
+        "joel": 20419.6,
+        "salmazaime": 20351.73,
+        "ismail_achibat": 20292.99,
+        "molivier": 20243.65,
+        "mayahamdy": 20012.13,
+        "e2606220": 20007.86,
+        "hendzormati": 19997.13,
+        "clement": 19995.77,
+        "random_trader": 19985.98,
+        "franck": 19984.59,
+        "aziz": 19984.59,
+        "paul_transon": 19983.23,
+        "eric-lefebvre": 19980.78,
+        "lodesthard": 19955.34,
+        "random_buyer": 19931.77,
+        "warren": 19913.2,
+        "tester": 18869.75,
+        "random_seller": 18005.8
+      }
     }
   ]
 }
