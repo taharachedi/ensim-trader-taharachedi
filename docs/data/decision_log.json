@@ -4181,6 +4181,79 @@
         "tester": 19047.94,
         "random_seller": 18005.8
       }
+    },
+    {
+      "run_at": "2026-11-30T11:06:19Z",
+      "market_tick": 396,
+      "registered": true,
+      "money": 10049.87,
+      "holdings": {
+        "A": 567.4,
+        "B": 681.56,
+        "C": 600.0
+      },
+      "decision": {
+        "A": -1.0,
+        "B": -0.918,
+        "C": 1.0
+      },
+      "details": {
+        "A": {
+          "signal": -1.0,
+          "period": 48,
+          "r2": 0.98,
+          "price": 5.5548,
+          "forecast": 4.9065,
+          "horizon": 14,
+          "expected_move_pct": -11.67,
+          "reason": "sell: cycle 48 ticks (R2 0.98) forecasts -11.7% in 14 ticks",
+          "final": -1.0
+        },
+        "B": {
+          "signal": -0.918,
+          "period": 96,
+          "r2": 0.988,
+          "price": 12.6423,
+          "forecast": 11.4673,
+          "horizon": 28,
+          "expected_move_pct": -9.29,
+          "reason": "sell: cycle 96 ticks (R2 0.99) forecasts -9.3% in 28 ticks",
+          "final": -0.918
+        },
+        "C": {
+          "signal": 1.0,
+          "period": 24,
+          "r2": 0.978,
+          "price": 0.9714,
+          "forecast": 1.4549,
+          "horizon": 7,
+          "expected_move_pct": 49.77,
+          "reason": "buy: cycle 24 ticks (R2 0.98) forecasts +49.8% in 7 ticks",
+          "final": 1.0
+        }
+      },
+      "leaderboard": {
+        "taharachedi": 22401.03,
+        "gaspard": 21661.75,
+        "salmazaime": 20914.77,
+        "joel": 20679.41,
+        "molivier": 20537.67,
+        "ismail_achibat": 20340.18,
+        "random_trader": 20329.59,
+        "mayahamdy": 20312.8,
+        "eric-lefebvre": 20236.69,
+        "franck": 20195.72,
+        "clement": 20183.88,
+        "paul_transon": 20180.84,
+        "hendzormati": 20176.4,
+        "lodesthard": 20176.21,
+        "aziz": 20153.01,
+        "random_buyer": 20143.84,
+        "warren": 20119.77,
+        "e2606220": 20084.64,
+        "tester": 19140.12,
+        "random_seller": 18005.8
+      }
     }
   ]
 }
