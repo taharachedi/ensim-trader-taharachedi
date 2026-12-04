@@ -4634,6 +4634,82 @@
         "tester": 19228.86,
         "random_seller": 18005.8
       }
+    },
+    {
+      "run_at": "2026-12-04T18:16:03Z",
+      "market_tick": 404,
+      "registered": true,
+      "money": 21467.16,
+      "holdings": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 880.7
+      },
+      "decision": {
+        "A": -1.0,
+        "B": -0.836,
+        "C": -1.0
+      },
+      "details": {
+        "A": {
+          "signal": -1.0,
+          "period": 48,
+          "r2": 0.978,
+          "price": 5.3767,
+          "forecast": 4.3095,
+          "horizon": 14,
+          "expected_move_pct": -19.85,
+          "reason": "sell: cycle 48 ticks (R2 0.98) forecasts -19.8% in 14 ticks",
+          "final": -1.0
+        },
+        "B": {
+          "signal": -0.836,
+          "period": 96,
+          "r2": 0.988,
+          "price": 12.3879,
+          "forecast": 11.3399,
+          "horizon": 28,
+          "expected_move_pct": -8.46,
+          "reason": "sell: cycle 96 ticks (R2 0.99) forecasts -8.5% in 28 ticks",
+          "final": -0.836
+        },
+        "C": {
+          "signal": -1.0,
+          "period": 24,
+          "r2": 0.977,
+          "price": 1.202,
+          "forecast": 0.7684,
+          "horizon": 7,
+          "expected_move_pct": -36.07,
+          "reason": "sell: cycle 24 ticks (R2 0.98) forecasts -36.1% in 7 ticks",
+          "final": -1.0
+        }
+      },
+      "leaderboard": {
+        "taharachedi": 22525.78,
+        "gaspard": 21826.42,
+        "salmazaime": 21259.25,
+        "mayahamdy": 20587.34,
+        "joel": 20586.45,
+        "molivier": 20546.2,
+        "eric-lefebvre": 20507.14,
+        "lodesthard": 20383.2,
+        "paul_transon": 20309.54,
+        "franck": 20276.28,
+        "baha_affes": 20227.35,
+        "clement": 20127.38,
+        "adamhassen": 20038.21,
+        "omar-elmoujahid": 20025.38,
+        "random_trader": 20007.6,
+        "random_buyer": 19934.69,
+        "hendzormati": 19933.1,
+        "warren": 19902.28,
+        "ismail_achibat": 19897.77,
+        "aziz": 19865.84,
+        "e2606220": 19798.23,
+        "tester": 19273.13,
+        "random_seller": 18005.8
+      }
     }
   ]
 }
