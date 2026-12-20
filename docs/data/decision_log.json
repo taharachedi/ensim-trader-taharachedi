@@ -7674,6 +7674,82 @@
         "random_seller": 18005.8,
         "lodesthard": 17655.93
       }
+    },
+    {
+      "run_at": "2026-12-20T00:29:45Z",
+      "market_tick": 443,
+      "registered": true,
+      "money": 433.48,
+      "holdings": {
+        "A": 1602.9,
+        "B": 1258.94,
+        "C": 350.4
+      },
+      "decision": {
+        "A": -0.948,
+        "B": 0.333,
+        "C": 1.0
+      },
+      "details": {
+        "A": {
+          "signal": -0.948,
+          "period": 48,
+          "r2": 0.974,
+          "price": 5.5373,
+          "forecast": 4.9983,
+          "horizon": 14,
+          "expected_move_pct": -9.73,
+          "reason": "sell: cycle 48 ticks (R2 0.97) forecasts -9.7% in 14 ticks",
+          "final": -0.948
+        },
+        "B": {
+          "signal": 1.0,
+          "period": 96,
+          "r2": 0.988,
+          "price": 11.5255,
+          "forecast": 13.3638,
+          "horizon": 28,
+          "expected_move_pct": 15.95,
+          "reason": "buy: cycle 96 ticks (R2 0.99) forecasts +16.0% in 28 ticks",
+          "final": 0.333
+        },
+        "C": {
+          "signal": 1.0,
+          "period": 24,
+          "r2": 0.976,
+          "price": 0.6992,
+          "forecast": 1.1617,
+          "horizon": 7,
+          "expected_move_pct": 66.15,
+          "reason": "buy: cycle 24 ticks (R2 0.98) forecasts +66.2% in 7 ticks",
+          "final": 1.0
+        }
+      },
+      "leaderboard": {
+        "taharachedi": 24064.11,
+        "gaspard": 23702.62,
+        "mayahamdy": 22243.18,
+        "paul_transon": 22006.81,
+        "eric-lefebvre": 21851.39,
+        "baha_affes": 21583.42,
+        "joel": 21210.98,
+        "molivier": 20800.41,
+        "franck": 20684.57,
+        "e2606220": 20638.25,
+        "omar-elmoujahid": 20511.9,
+        "salmazaime": 20239.06,
+        "clement": 19846.09,
+        "adamhassen": 19541.74,
+        "random_trader": 19499.47,
+        "hendzormati": 18822.45,
+        "ismail_achibat": 18776.32,
+        "random_buyer": 18691.59,
+        "tester": 18600.54,
+        "aziz": 18210.09,
+        "warren": 18208.29,
+        "random_seller": 18005.8,
+        "lodesthard": 17700.27
+      }
     }
   ]
 }
